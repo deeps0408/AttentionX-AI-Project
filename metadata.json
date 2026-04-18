@@ -1,0 +1,6 @@
+{
+  "name": "AttentionX++",
+  "description": "AI-powered automated content repurposing engine. Turn long videos into viral shorts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
